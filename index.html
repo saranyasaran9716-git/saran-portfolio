@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saranya — Computer Science Student Portfolio | Python, Java, SQL, AI & IoT" />
+  <title>Saranya | Computer Science Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Gradient Orbs -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">Saranya<span class="grad-text">.</span></a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <select id="bg-theme-select" class="theme-select" aria-label="Change background color">
+          <option value="cosmic">🎨 Cosmic Dark</option>
+          <option value="ocean">🌊 Deep Ocean</option>
+          <option value="emerald">🌿 Midnight Emerald</option>
+          <option value="crimson">🌹 Crimson Night</option>
+          <option value="light">☀️ Clean Light</option>
+        </select>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-content reveal">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Open to Internships &amp; Entry-Level Roles
+        </div>
+        <h1>Hi, I'm <span class="grad-text">Saranya</span></h1>
+        <p class="hero-subtitle">
+          Final Year MCA Student
+        </p>
+        <p class="hero-desc">
+          Passionate about building intelligent software, clean web interfaces, and connected IoT systems using HTML, CSS, SQL, Artificial Intelligence, and IoT.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-gradient" id="download-resume-btn">
+            ⬇ Download Resume
+          </button>
+          <a href="#projects" class="btn btn-outline">Explore Projects</a>
+        </div>
+
+        <div class="social-row" aria-label="Social Media Links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Image Card -->
+      <div class="hero-visual reveal">
+        <div class="profile-ring">
+          <div class="profile-card">
+            <img id="profile-img" src="file:///C:/Users/saran/.gemini/antigravity/brain/ed66a11c-c63b-4758-b61f-3924e088e995/.user_uploaded/media_1796886990934_14735f22.jpg" class="profile-avatar" alt="Saranya Profile Photo" onerror="this.classList.add('hidden');document.getElementById('profile-svg').classList.remove('hidden');" />
+            <svg id="profile-svg" viewBox="0 0 240 240" class="profile-avatar hidden" role="img" aria-label="Saranya Profile Avatar">
+              <defs>
+                <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#7c3aed" />
+                  <stop offset="100%" stop-color="#3b82f6" />
+                </linearGradient>
+              </defs>
+              <rect width="240" height="240" rx="120" fill="#131629" />
+              <circle cx="120" cy="120" r="112" fill="url(#avatarGrad)" opacity="0.18" />
+              <!-- Stylized Portrait Silhouette -->
+              <circle cx="120" cy="92" r="38" fill="url(#avatarGrad)" />
+              <path d="M54 205c8-40 34-60 66-60s58 20 66 60" fill="url(#avatarGrad)" opacity="0.9" />
+              <text x="120" y="102" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700" font-family="sans-serif">S</text>
+            </svg>
+            <label for="photo-upload" class="upload-photo-btn" title="Import profile photo">
+              📷 Import Photo
+            </label>
+            <input type="file" id="photo-upload" accept="image/*" class="hidden" />
+            <div class="floating-chip chip-1">🤖 AI &amp; ML</div>
+            <div class="floating-chip chip-2">📡 IoT Systems</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section container reveal">
+      <div class="section-head">
+        <h2>About <span class="grad-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card about-text">
+          <p>
+            Hello! I'm <strong>Saranya</strong>, a Final Year MCA student passionate about programming, database design, and emerging technologies.
+          </p>
+          <p>
+            I love combining <strong>Artificial Intelligence</strong> and <strong>IoT</strong> with clean web design to build practical real-world applications.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="glass-card stat-box">
+            <h3 class="grad-text">5+</h3>
+            <p>Core Skills</p>
+          </div>
+          <div class="glass-card stat-box">
+            <h3 class="grad-text">2+</h3>
+            <p>Mobile App, AI &amp; IoT Projects</p>
+          </div>
+          <div class="glass-card stat-box">
+            <h3 class="grad-text">3+</h3>
+            <p>Verified Certifications</p>
+          </div>
+          <div class="glass-card stat-box">
+            <h3 class="grad-text">100%</h3>
+            <p>Commitment to Learning</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section container reveal">
+      <div class="section-head">
+        <span class="section-tag">Academic Journey</span>
+        <h2>Education <span class="grad-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2025 – 2027</span>
+          <h3>Master of Computer Applications (MCA) — Final Year</h3>
+          <p class="timeline-inst">Meenakshi College for Women, Kodambakkam</p>
+        </div>
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2021 – 2024</span>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="timeline-inst">Shri Krishnaswamy College for Women, Anna Nagar</p>
+          <p class="timeline-desc">
+            Built a strong foundation in programming, data structures, relational databases, and web application development.
+          </p>
+        </div>
+        <div class="timeline-item glass-card">
+          <span class="timeline-year">2019 – 2021</span>
+          <h3>Higher Secondary Education (Computer Application)</h3>
+          <p class="timeline-inst">Ramakrishna Vidhya Niketan Higher Secondary School, Thiruverkadu</p>
+          <p class="timeline-desc">
+            Completed higher secondary studies with distinction in Mathematics and Computer Application fundamentals.
+          </p>
+        </div>
+      </div>
+
+      <!-- Academic Performance Chart -->
+      <div class="academic-perf">
+        <div class="glass-card perf-chart-card">
+          <h3 class="perf-chart-title">Academic Performance <span class="grad-text">Chart (%)</span></h3>
+          <div class="bar-chart" role="img" aria-label="Academic Performance Bar Chart: HSC 89.5%, BCA 86%, MCA 88%">
+            <div class="bar-row">
+              <span class="bar-label">HSC / 12th (2019–2021)</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 89.5%;">89.5%</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">BCA (2021–2024)</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 86%;">8.6 CGPA (86%)</div>
+              </div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">MCA (2025–2027)</span>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 88%;">8.8 CGPA (88%)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section container reveal">
+      <div class="section-head">
+        <span class="section-tag">Capabilities</span>
+        <h2>Technical <span class="grad-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid" id="skills-grid">
+        <!-- Rendered cleanly by JS with animated progress bars -->
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container reveal">
+      <div class="section-head">
+        <span class="section-tag">Portfolio</span>
+        <h2>Featured <span class="grad-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section container reveal">
+      <div class="section-head">
+        <span class="section-tag">Achievements</span>
+        <h2>Courses &amp; <span class="grad-text">Certificates</span></h2>
+      </div>
+      <div class="cert-grid">
+        <article class="glass-card cert-card">
+          <div class="cert-icon">💻</div>
+          <div>
+            <h3>Microsoft Office (Basic &amp; Advanced)</h3>
+            <p class="cert-org">State Government</p>
+            <p class="cert-desc">Completed Microsoft Office course of both Basic and Advanced levels conducted by the State Government.</p>
+          </div>
+        </article>
+        <article class="glass-card cert-card">
+          <div class="cert-icon">📱</div>
+          <div>
+            <h3>Mobile Application Development</h3>
+            <p class="cert-org">Beeja Academy • Shri Krishnaswamy College for Women, Anna Nagar</p>
+            <p class="cert-desc">Completed Mobile Application Development course conducted by Beeja Academy at Shri Krishnaswamy College for Women, Anna Nagar.</p>
+          </div>
+        </article>
+        <article class="glass-card cert-card">
+          <div class="cert-icon">📡</div>
+          <div>
+            <h3>Internet of Things (IoT)</h3>
+            <p class="cert-org">Beeja Academy • Shri Krishnaswamy College for Women, Anna Nagar</p>
+            <p class="cert-desc">Completed Internet of Things (IoT) course conducted by Beeja Academy at Shri Krishnaswamy College for Women, Anna Nagar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container reveal">
+      <div class="section-head">
+        <span class="section-tag">Connect</span>
+        <h2>Contact <span class="grad-text">Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="glass-card contact-info">
+          <h3>Let's Build Something Together</h3>
+          <p>
+            Feel free to reach out for internships, college project collaborations, or technical discussions in AI, IoT, and Software Development.
+          </p>
+          <div class="contact-meta">
+            <div><strong>Name:</strong> Saranya</div>
+            <div><strong>Role:</strong> Final Year MCA Student</div>
+            <div><strong>Focus:</strong> HTML, CSS, SQL, AI &amp; IoT</div>
+          </div>
+          <div class="social-row">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">LinkedIn ↗</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">GitHub ↗</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">Instagram ↗</a>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gradient">Send Message ✨</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> <strong>Saranya</strong> — Computer Science Student Portfolio.</p>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal glass-card" role="dialog" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      <span class="section-tag" id="modal-tag">Project</span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-tech" id="modal-tech"></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modal-link" class="btn btn-gradient">GitHub / Demo ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

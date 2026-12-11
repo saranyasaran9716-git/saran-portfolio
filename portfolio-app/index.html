@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student & Developer Portfolio Application — Projects, Skills, Experience, and Contact." />
+  <title>Portfolio | BCA / MCA Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" id="nav-brand">Portfolio<span>.</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm" id="theme-toggle" aria-label="Toggle dark or light mode">
+          <span id="theme-icon">☀️</span>
+        </button>
+        <button class="btn btn-outline btn-sm" id="open-admin-btn">
+          ⚙️ Admin Mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero container">
+      <div class="hero-content">
+        <div class="status-badge" id="hero-status">
+          <span class="status-dot"></span>
+          <span id="availability-text">Open to Work & Internships</span>
+        </div>
+        <h1 id="hero-name">Aarav Sharma</h1>
+        <p class="hero-headline" id="hero-headline">
+          MCA Final Year Student & Full-Stack Developer
+        </p>
+        <p class="hero-bio" id="hero-bio">
+          I build fast, accessible, and database-driven web applications using React, Node.js, and MySQL. Passionate about clean architecture and solving real-world problems.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <button class="btn btn-secondary" id="print-resume-btn">📄 Resume / Print</button>
+          <button class="btn btn-ghost" id="copy-email-btn">📋 Copy Email</button>
+        </div>
+        <div class="social-links" id="social-links"></div>
+      </div>
+
+      <div class="hero-card">
+        <div class="bento-stat">
+          <span class="bento-label">Location</span>
+          <strong id="hero-location">Bengaluru, India</strong>
+        </div>
+        <div class="bento-stat">
+          <span class="bento-label">Email</span>
+          <strong id="hero-email">aarav.sharma@example.com</strong>
+        </div>
+        <div class="bento-stat">
+          <span class="bento-label">Projects Built</span>
+          <strong id="stat-projects">4 Featured</strong>
+        </div>
+        <div class="bento-stat">
+          <span class="bento-label">Focus</span>
+          <strong>Full-Stack &amp; SQL</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <div>
+          <h2>Featured Projects</h2>
+          <p class="section-sub">Real-world applications with architecture details and source links.</p>
+        </div>
+        <div class="filter-tabs" id="project-filters"></div>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <div>
+          <h2>Technical Skills</h2>
+          <p class="section-sub">Core languages, frameworks, databases, and tools I work with.</p>
+        </div>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <!-- Experience & Certifications Section -->
+    <section id="experience" class="section container">
+      <div class="two-col">
+        <div>
+          <h2>Education &amp; Experience</h2>
+          <p class="section-sub">Academic background and internship milestones.</p>
+          <div class="timeline" id="experience-timeline"></div>
+        </div>
+        <div>
+          <h2>Certifications &amp; Awards</h2>
+          <p class="section-sub">Verified credentials and hackathon achievements.</p>
+          <div class="cert-list" id="certifications-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+          <p class="section-sub">
+            Have a job opportunity, internship, or project collaboration? Send a message directly.
+          </p>
+          <div class="contact-highlights">
+            <div class="contact-item">
+              <span>📧</span>
+              <div>
+                <small>Email</small>
+                <p id="contact-email-display">aarav.sharma@example.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span>📍</span>
+              <div>
+                <small>Location</small>
+                <p id="contact-location-display">Bengaluru, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="sender-name">Your Name *</label>
+              <input type="text" id="sender-name" placeholder="Recruiter / HR Name" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email Address *</label>
+              <input type="email" id="sender-email" placeholder="hr@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="sender-subject">Subject</label>
+            <input type="text" id="sender-subject" placeholder="Interview / Internship Opportunity" />
+          </div>
+          <div class="form-group">
+            <label for="sender-message">Message *</label>
+            <textarea id="sender-message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="footer-year"></span> <span id="footer-name">Aarav Sharma</span>. Built for BCA / MCA Portfolio.</p>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modal-project-title">
+      <button class="modal-close" id="close-project-modal" aria-label="Close modal">✕</button>
+      <span class="tag" id="modal-project-category">Full-Stack</span>
+      <h3 id="modal-project-title">Project Title</h3>
+      <p class="modal-summary" id="modal-project-summary"></p>
+      <div class="modal-section">
+        <h4>Technical Overview &amp; Solution</h4>
+        <p id="modal-project-description"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div class="tag-list" id="modal-project-stack"></div>
+      </div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-live-link">Live Demo ↗</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="modal-github-link">GitHub Repo ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin / Student Update Panel Modal -->
+  <div class="modal-backdrop" id="admin-modal" aria-hidden="true">
+    <div class="modal modal-lg" role="dialog" aria-labelledby="admin-modal-title">
+      <button class="modal-close" id="close-admin-modal" aria-label="Close admin panel">✕</button>
+      <h3 id="admin-modal-title">Student / Admin Update Panel</h3>
+      <p class="section-sub">Update your portfolio details live. Changes are saved in your browser.</p>
+
+      <div class="admin-tabs">
+        <button class="tab-btn active" data-admin-tab="profile">Edit Profile</button>
+        <button class="tab-btn" data-admin-tab="projects">Manage Projects</button>
+        <button class="tab-btn" data-admin-tab="messages">Inbox (<span id="unread-count">0</span>)</button>
+      </div>
+
+      <!-- Tab 1: Edit Profile -->
+      <div class="admin-tab-content active" id="tab-profile">
+        <form id="admin-profile-form" class="admin-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="edit-name">Full Name</label>
+              <input type="text" id="edit-name" required />
+            </div>
+            <div class="form-group">
+              <label for="edit-email">Email</label>
+              <input type="email" id="edit-email" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="edit-headline">Headline / Role</label>
+              <input type="text" id="edit-headline" required />
+            </div>
+            <div class="form-group">
+              <label for="edit-location">Location</label>
+              <input type="text" id="edit-location" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="edit-availability">Availability Status</label>
+            <select id="edit-availability">
+              <option value="Open to Work & Internships">Open to Work &amp; Internships</option>
+              <option value="Available for Internships">Available for Internships</option>
+              <option value="Open to Full-Time Roles">Open to Full-Time Roles</option>
+              <option value="Available for Freelance">Available for Freelance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="edit-bio">Short Bio</label>
+            <textarea id="edit-bio" rows="3" required></textarea>
+          </div>
+          <div class="admin-actions-row">
+            <button type="submit" class="btn btn-primary">Save Profile</button>
+            <button type="button" class="btn btn-ghost" id="reset-demo-btn">Reset Demo Data</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Tab 2: Manage Projects -->
+      <div class="admin-tab-content" id="tab-projects">
+        <form id="admin-project-form" class="admin-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="new-proj-title">Project Title *</label>
+              <input type="text" id="new-proj-title" placeholder="e.g., Campus Placement Portal" required />
+            </div>
+            <div class="form-group">
+              <label for="new-proj-category">Category *</label>
+              <select id="new-proj-category">
+                <option value="Full-Stack">Full-Stack</option>
+                <option value="Frontend">Frontend</option>
+                <option value="AI / ML">AI / ML</option>
+                <option value="Database / Backend">Database / Backend</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="new-proj-summary">Short Summary *</label>
+            <input type="text" id="new-proj-summary" placeholder="One-line summary for the project card" required />
+          </div>
+          <div class="form-group">
+            <label for="new-proj-desc">Detailed Description</label>
+            <textarea id="new-proj-desc" rows="2" placeholder="Problem solved, architecture, key features..."></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="new-proj-stack">Tech Stack (comma-separated) *</label>
+              <input type="text" id="new-proj-stack" placeholder="React, Node.js, MySQL" required />
+            </div>
+            <div class="form-group">
+              <label for="new-proj-github">GitHub URL</label>
+              <input type="url" id="new-proj-github" placeholder="https://github.com/username/repo" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">+ Add Project</button>
+        </form>
+
+        <div class="admin-list" id="admin-projects-list"></div>
+      </div>
+
+      <!-- Tab 3: Messages Inbox -->
+      <div class="admin-tab-content" id="tab-messages">
+        <div class="admin-list" id="admin-messages-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
